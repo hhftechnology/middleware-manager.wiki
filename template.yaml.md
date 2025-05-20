@@ -329,7 +329,7 @@ middlewares:
       ipwhitelistshaper:
         knockEndpoint: "/knock-knock"
         approvalURL: "https://wallos.development.hhf.technology"
-        notificationURL: "https://discord.com/api/webhooks/1321811456835981312/adLcOAfyQZ4hbOD8UhJZCcDZNBFQs_wRHhRTK__zrg4eBFmaaUrphevVU6_BF9tC-GZT"
+        notificationURL: "https://discord.com/api/webhooks/adLcOAfyQZ4hbOD8UhJZCcDZNBFQs_wRHhRTK__zrg4eBFmaaUrphevVU6_BF9tC-GZT"
         defaultPrivateClassSources: true
         expirationTime: 300
         ipStrategyDepth: 0

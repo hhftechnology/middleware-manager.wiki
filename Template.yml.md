@@ -533,4 +533,27 @@ middlewares:
         spaIndex: "index.html"
         cacheControl:
           "*": "no-cache, no-store, must-revalidate"
+# Cloudflare Access Authentication Middleware Template
+  - id: "cloudflare-access"
+    name: "Cloudflare Access Authentication"
+    type: "plugin"
+    config:
+      cloudflare-access:
+        # Required: Your Cloudflare Access team domain (e.g., "https://yourteam.cloudflareaccess.com")
+        teamDomain: "https://yourteam.cloudflareaccess.com"
+        
+        # Required: The Application Audience (AUD) tag from your Cloudflare Access application
+        policyAUD: "1234abcd5678efgh9012ijkl3456mnop"
+        
+        # Optional: Set to true to skip the client ID verification (default: false)
+        skipClientIDCheck: false
+        
+        # Optional: Set to true to skip the token expiry verification (default: false)
+        skipExpiryCheck: false
+        
+        # Optional: Title shown on the access denied page (default: "Access Denied")
+        blockPageTitle: "Access Denied"
+        
+        # Optional: Message shown on the access denied page
+        blockPageMessage: "You don't have permission to access this resource. Please authenticate through Cloudflare Access."
 ```
